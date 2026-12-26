@@ -1,0 +1,55 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1084526,
+    "appName": "Photos for Amazfit",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "K3Soft",
+    "description": "Free photo gallery for Amazfit Bip 6 with phone upload, albums, zoom, and watch delete"
+  },
+  "permissions": [
+    "data:os.device.info",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0.0",
+      "target": "4.0.0",
+      "minVersion": "3.0.0"
+    }
+  },
+  "targets": {
+    "bip6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        { "name": "bip6-a", "deviceSource": 9765120 },
+        { "name": "bip6-b", "deviceSource": 9765121 },
+        { "name": "bip6-c", "deviceSource": 10158337 }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Photos for Amazfit"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

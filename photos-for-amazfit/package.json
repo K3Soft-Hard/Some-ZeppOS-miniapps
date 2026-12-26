@@ -1,0 +1,13 @@
+{
+  "name": "amaztube",
+  "version": "1.0.0",
+  "description": "AmazTube — YouTube search & phone-bridged video frame streamer for Amazfit Bip 6",
+  "private": true,
+  "dependencies": {
+    "@zeppos/zml": "0.0.43"
+  },
+  "scripts": {
+    "build": "zeus build",
+    "preview": "zeus preview"
+  }
+}

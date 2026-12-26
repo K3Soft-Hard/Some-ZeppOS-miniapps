@@ -1,0 +1,61 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1084525,
+    "appName": "AmazTube",
+    "appType": "app",
+    "version": {
+      "code": 5,
+      "name": "1.4.0"
+    },
+    "icon": "icon.png",
+    "vender": "K3Soft",
+    "description": "Free YouTube search and phone-to-watch video streamer for Amazfit Bip 6"
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0.0",
+      "target": "4.0.0",
+      "minVersion": "3.0.0"
+    }
+  },
+  "targets": {
+    "bip6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        {
+          "name": "Amazfit Bip 6",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "Amazfit Bip 6",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "Amazfit Bip 6",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "AmazTube"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

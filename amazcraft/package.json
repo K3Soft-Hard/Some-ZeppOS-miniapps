@@ -1,0 +1,13 @@
+{
+  "name": "amazcraft",
+  "version": "1.2.0",
+  "description": "AmazCraft — 3D voxel sandbox for Amazfit Bip 6",
+  "private": true,
+  "dependencies": {
+    "@zeppos/zml": "0.0.43"
+  },
+  "scripts": {
+    "build": "zeus build",
+    "preview": "zeus preview"
+  }
+}
