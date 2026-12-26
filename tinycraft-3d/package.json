@@ -1,0 +1,10 @@
+{
+  "name": "tinycraft-3d",
+  "version": "1.0.0",
+  "description": "Ultra-low-RAM 3D voxel sandbox (Minecraft Classic style) for Amazfit Bip 6",
+  "private": true,
+  "scripts": {
+    "build": "zeus build",
+    "preview": "zeus preview"
+  }
+}
